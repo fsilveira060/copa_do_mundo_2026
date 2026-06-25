@@ -1,0 +1,2 @@
+auc_train,auc_test,acc_train,acc_test,criterion,max_depth,max_features,min_samples_leaf,n_estimators
+0.6747350506080084,0.6271615775371218,0.653235294117647,0.634986634986635,entropy,,sqrt,50,500
